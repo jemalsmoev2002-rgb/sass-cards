@@ -1,0 +1,53 @@
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+}
+
+.card, .html-card, .css-card, .js-card {
+    padding: 24px;
+    border-radius: 12px;
+    background-color: #f8fafc;
+    font-family: Arial, sans-serif;
+    width: 280px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover, .html-card:hover, .css-card:hover, .js-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title, .html-title, .css-title, .js-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+}
+
+.html-card {
+    border: 2px solid #e34f26;
+    color: #e34f26;
+}
+
+.html-title {
+    border-bottom: 1px solid #e34f26;
+}
+
+.css-card {
+    border: 2px solid #1572b6;
+    color: #1572b6;
+}
+
+.css-title {
+    border-bottom: 1px solid #1572b6;
+}
+
+.js-card {
+    border: 2px solid #d4a017;
+    color: #b58900;
+}
+
+.js-title {
+    border-bottom: 1px solid #d4a017;
+}

@@ -1,0 +1,63 @@
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+}
+
+// 1. საერთო კლასი ბარათებისთვის
+.card {
+    padding: 24px;
+    border-radius: 12px;
+    background-color: #f8fafc;
+    font-family: Arial, sans-serif;
+    width: 280px;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+}
+
+// 2. დამატებითი საერთო კლასი სათაურებისთვის
+.card-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+}
+
+// 3. ბარათების ინდივიდუალური კლასები (@extend .card)
+.html-card {
+    @extend .card;
+    border: 2px solid #e34f26;
+    color: #e34f26;
+}
+
+.css-card {
+    @extend .card;
+    border: 2px solid #1572b6;
+    color: #1572b6;
+}
+
+.js-card {
+    @extend .card;
+    border: 2px solid #d4a017;
+    color: #b58900;
+}
+
+// 4. სათაურების ინდივიდუალური კლასები (@extend .card-title)
+.html-title {
+    @extend .card-title;
+    border-bottom: 1px solid #e34f26;
+}
+
+.css-title {
+    @extend .card-title;
+    border-bottom: 1px solid #1572b6;
+}
+
+.js-title {
+    @extend .card-title;
+    border-bottom: 1px solid #d4a017;
+}
